@@ -2,8 +2,8 @@
 
 My name is Anton. I'am CTO at [On The Spot Development](https://onthespotdev.com/). We help to build and scale sofware development teams.
 
-- 🔭 I’m currently working on AI assistant for review of legal documents.
 - Pet projects:
+  - [cerbo](https://github.com/antono/glaz) - notes and semantic memory for humans and agents
   - [glaz](https://github.com/antono/glaz) - companion app and OS for open source smart glasses
   - [groove.academy](https://groove.academy) - Free drum lessons that scroll by in your browser — bring a MIDI kit or tap the on-screen pads.
   - [Mailbrus](https://github.com/antono/mailbrus) - pimalaya based email client
